@@ -26,18 +26,18 @@
 - instagram | Instagram | https://www.instagram.com/u7ama.aslam/
 - facebook | Facebook | https://www.facebook.com/u7ama.jatt
 - phone | Phone | tel:+923016441046
-- upwork | Upwork | https://www.upwork.com/freelancers/usamaa241?mp_source=share
+- upwork | Upwork | https://www.upwork.com/freelancers/~0132997a5f96d10b1f
 - resume | Resume | https://u7ama.github.io/resume/
 
 ## Experience
 
-### freelance-upwork | Full Stack Engineer | Freelance via Upwork | Remote | Jul 2024 - Present
+### freelance-upwork | Full Stack Engineer | Freelance via Upwork | Remote (Gujranwala) | Jul 2024 - Present
 
-- website | https://www.upwork.com/freelancers/usamaa241?mp_source=share
+- website | https://www.upwork.com/freelancers/~0132997a5f96d10b1f
 - summary | Provide freelance full-stack development services to clients through Upwork.
 - detail | Work independently through Upwork on full-stack development.
 
-### alignav | Full Stack Engineer | AlignAV | Remote | Aug 2024 - Sep 2026
+### alignav | Full Stack Engineer | AlignAV | Remote (Gujranwala) | Aug 2024 - Sep 2026
 
 - website | https://www.alignav.com/
 - summary | Developed dashboards, edge services, and AI tools for an AV/IoT monitoring platform covering 5,000+ connected devices.
@@ -47,7 +47,7 @@
 - detail | Added AI-assisted import mapping and validation warnings, with human review before records are saved.
 - detail | Managed deployment pipelines using Azure DevOps and Docker.
 
-### olumi-tech | Node.js Developer | Olumi Tech | Remote | Nov 2023 - Jan 2025
+### olumi-tech | Node.js Developer | Olumi Tech | Remote (Gujranwala) | Nov 2023 - Jan 2025
 
 - summary | Delivered full-stack features, APIs, integrations, and deployment support across seven client products.
 - detail | Built frontend features and backend APIs using React, Node.js, and Python/FastAPI.
@@ -65,7 +65,7 @@
 - detail | Built independently deployable Next.js/TypeScript microfrontends and reusable web components with Stencil.js and Bit.
 - detail | Integrated PostgreSQL and GraphQL/Hasura, alongside Stripe, Braintree, SendGrid, WhatsApp Business API, Amadeus, DocuSign, and Adobe PDF generation.
 
-### stash-technologies | React/Node.js Developer | Stash Technologies | Remote | Mar 2022 - Aug 2022
+### stash-technologies | React/Node.js Developer | Stash Technologies | Remote (Islamabad) | Mar 2022 - Aug 2022
 
 - website | https://stashtechnologies.com/
 - summary | Built hotel discovery and booking flows for Roomph.pk using React, Node.js, REST APIs, and MongoDB.

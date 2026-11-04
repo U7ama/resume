@@ -16,23 +16,23 @@ Full-stack engineer with 4+ years building production SaaS applications, APIs, a
 - website | https://portfolio.usamaaslam.site/ | usamaaslam.site
 - linkedin | https://www.linkedin.com/in/usama-aslam-638584194/ | linkedin.com/in/usama-aslam-638584194
 - github | https://github.com/U7ama | github.com/U7ama
-- phone | tel:+923016441046 | +92 301 6441046 · Lahore, Pakistan
-- upwork | https://www.upwork.com/freelancers/usamaa241?mp_source=share | upwork.com/freelancers/usamaa241
+- phone | tel:+923016441046 | +92 301 6441046 · Gujranwala, Pakistan
+- upwork | https://www.upwork.com/freelancers/~0132997a5f96d10b1f | Upwork profile
 
 ## Experience
 
-### Full Stack Engineer | Freelance via Upwork (Remote) | Jul 2024 - Present
+### Full Stack Engineer | Freelance via Upwork (Remote, Gujranwala) | Jul 2024 - Present
 
 - Provide freelance full-stack development services to clients through Upwork.
 
-### Full Stack Engineer | AlignAV (Remote) | Aug 2024 - Sep 2026
+### Full Stack Engineer | AlignAV (Remote, Gujranwala) | Aug 2024 - Sep 2026
 
 - Built [AlignAV](https://www.alignav.com/) asset-management dashboards and real-time AV/IoT monitoring services for 5,000+ connected devices, including Azure IoT edge services and a C# Windows monitoring client.
 - Implemented a tenant-scoped, read-only AI assistant providing cited troubleshooting guidance from authorized room/device data and knowledge articles.
 - Added AI-assisted import mapping and validation warnings, with human review before records are saved.
 - Managed deployment pipelines using Azure DevOps and Docker.
 
-### Node.js Developer | Olumi Tech (Remote) | Nov 2023 - Jan 2025
+### Node.js Developer | Olumi Tech (Remote, Gujranwala) | Nov 2023 - Jan 2025
 
 - Delivered full-stack features, APIs, and integrations across seven healthcare, travel, e-commerce, and productivity products using React, Node.js, and FastAPI, with cloud deployment support.
 - Integrated Gemini image analysis for ingredient identification and recipe discovery in [Cool Potato](https://apps.apple.com/ca/app/coolpotato/id6677017071), and OpenAI-assisted journaling in Diary Synergy.
@@ -43,7 +43,7 @@ Full-stack engineer with 4+ years building production SaaS applications, APIs, a
 - Automated AWS/GCP infrastructure with Terraform and deployed Kong Ingress on GKE/Anthos.
 - Built independently deployable Next.js/TypeScript microfrontends and integrated PostgreSQL/GraphQL services with payments, messaging, travel, document signing, and PDF generation.
 
-### React/Node.js Developer | Stash Technologies (Remote) | Mar 2022 - Aug 2022
+### React/Node.js Developer | Stash Technologies (Remote, Islamabad) | Mar 2022 - Aug 2022
 
 - Built hotel discovery and booking flows for [Roomph.pk](https://roomph.pk/) using React, Node.js, and MongoDB; reduced redundant rendering and API requests.
 
