@@ -27,7 +27,7 @@
 - facebook | Facebook | https://www.facebook.com/u7ama.jatt
 - phone | Phone | tel:+923016441046
 - upwork | Upwork | https://www.upwork.com/freelancers/~0132997a5f96d10b1f
-- resume | Resume | https://u7ama.github.io/resume/
+- resume | Resume | https://resume.usamaaslam.site/
 
 ## Experience
 
@@ -382,4 +382,4 @@
 - main | Main Portfolio | https://usamaaslam.site/
 - three-d | 3D Portfolio | https://3d.usamaaslam.site/
 - os | OS Portfolio | https://os.usamaaslam.site/
-- resume | Resume | https://u7ama.github.io/resume/
+- resume | Resume | https://resume.usamaaslam.site/
