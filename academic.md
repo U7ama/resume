@@ -58,10 +58,10 @@ CGPA: 3.30/4.00; aggregate: 70.42%. Result notified 1 December 2022. English-med
 
 ## Selected Projects
 
+- [AlignAV](https://www.alignav.com/) - Real-time AV/IoT monitoring platform and asset management for 5,000+ devices with Azure IoT, Cosmos DB, and AI assistant.
 - [Blindspot Edu](https://blindspot-edu.online) - Lecture-learning platform with prerequisite diagnostics, worked examples, and timestamped evidence; Next.js, FastAPI, Whisper, Qwen, AWS.
-- [DeviceOps AI Copilot](https://github.com/U7ama/deviceops-ai-copilot) - Multi-tenant AI copilot with pgvector retrieval, approval workflows, n8n automation, an Expo companion, and 40-case evaluation.
-- [Sunridge Medical](https://sunridgemedical.com/) - Clinic dashboard supporting patient, appointment, treatment, and laboratory-result workflows.
 - [Copilot Travel](https://copilottravel.com/) - Flight-search and booking component delivered through Xecutors.
+- [DeviceOps AI Copilot](https://github.com/U7ama/deviceops-ai-copilot) - Multi-tenant AI copilot with pgvector retrieval, approval workflows, n8n automation, an Expo companion, and 40-case evaluation.
 
 ## Technical Skills
 

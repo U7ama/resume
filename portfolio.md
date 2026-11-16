@@ -162,6 +162,7 @@
 
 ### blindspot-edu | Blindspot Edu | Applied AI / Education
 
+- featured | 2
 - summary | An AI learning platform that turns lecture recordings into guided lessons, identifies missing prerequisites, and connects explanations to timestamped source evidence.
 - detail | Built a Next.js and FastAPI application with audio/video upload, supported YouTube and direct-media imports, and in-browser lecture recording.
 - detail | Combined faster-whisper transcription and Qwen reasoning to check prerequisite coverage across the recording and generate guided learning paths, explanations, and worked examples.
@@ -189,6 +190,7 @@
 
 ### alignav-monitoring | AlignAV Monitoring | AI / SaaS / IoT
 
+- featured | 1
 - summary | Asset management and real-time monitoring for 5,000+ connected AV/IoT devices, with live room telemetry and AI troubleshooting guidance.
 - detail | Built a multi-tenant Next.js dashboard with Cosmos DB and WebSockets for live device status and room telemetry.
 - detail | Developed edge services and a C# Windows monitoring client communicating with Azure IoT Hub.
@@ -199,7 +201,7 @@
 
 ### copilot-travel | Copilot Travel | Travel / Web Component
 
-- featured | 2
+- featured | 3
 - summary | A reusable flight-search and booking web component delivered through Xecutors for integration into existing websites.
 - detail | Built a Next.js/TypeScript frontend and packaged it as a reusable web component with Stencil.js and Bit.
 - detail | Used Apollo GraphQL subgraphs and serverless functions deployed across GCP, AWS, and Azure, with load balancing for performance and availability.
@@ -211,7 +213,6 @@
 
 ### roomph | Roomph.pk | Hospitality / Booking
 
-- featured | 1
 - summary | A hotel discovery and booking platform in Pakistan.
 - detail | Built hotel discovery and booking flows using React, Node.js, MongoDB, and REST APIs.
 - detail | Supports hotel discovery, amenity comparison, real-time room availability, and booking, with responsive property profiles, photo galleries, and multi-step checkout.
@@ -222,7 +223,6 @@
 
 ### xecutors-platforms | Xecutors | Travel / Enterprise
 
-- featured | 3
 - summary | Full-stack contributions to subscription-based products, including backend services, frontend components, and integrations for travel, payments, documents, and communications.
 - technologies | Next.js, Node.js, GraphQL, PostgreSQL, Cloud Functions
 - link | Website | https://www.xecutors.com/

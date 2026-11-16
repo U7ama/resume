@@ -63,7 +63,7 @@ Relevant coursework: Communication & Presentation Skills; Technical and Business
 
 ## Selected Projects
 
+- [AlignAV](https://www.alignav.com/) - Real-time monitoring platform for 5,000+ connected AV/IoT devices with room telemetry and AI troubleshooting.
 - [Blindspot Edu](https://blindspot-edu.online) - Lecture-learning platform with knowledge checks, focused explanations, and recording links.
-- [DeviceOps AI Copilot](https://github.com/U7ama/deviceops-ai-copilot) - AI assistant with retrieval, approval workflows, automation, and a mobile companion.
-- [Sunridge Medical](https://sunridgemedical.com/) - Clinic dashboard for patient, appointment, treatment, and lab-result workflows.
 - [Copilot Travel](https://copilottravel.com/) - Reusable flight-search and booking component delivered through Xecutors.
+- [DeviceOps AI Copilot](https://github.com/U7ama/deviceops-ai-copilot) - AI assistant with retrieval, approval workflows, automation, and a mobile companion.
