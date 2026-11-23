@@ -186,6 +186,7 @@ DEALINGS IN THE FONT SOFTWARE.
   #cv ul { padding-left: 1.2rem; }
   .resume-section { margin-top: .65rem; break-inside: auto; }
   #cv h1 { border-bottom-width: 1px; }
+  #cv.print-measuring { padding: 0 !important; }
   #cv.print-measuring h1 { border-bottom-width: 0 !important; }
   #cv.print-compact { line-height: 1.2; }
   #cv.print-compact .resume-section { margin-top: .45rem; }

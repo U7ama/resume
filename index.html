@@ -927,7 +927,11 @@
       }
     }
   </style>
-  <link rel="stylesheet" href="studio.css?v=borderless-print-2">
+  <link rel="stylesheet" href="studio.css?v=print-margins-3">
+  <style id="mobilePrintPage" media="not all">
+    @page { size: A4; margin: 12.7mm; }
+    @media print { #cv { padding: 0 !important; } }
+  </style>
 </head>
 
 <body data-cv-type="software">
@@ -1184,15 +1188,20 @@
   </main>
 
   <script>
-    /* Keep print typography deterministic across all devices (Desktop & Mobile); layout is verified against one A4 page. */
+    // Mobile print services scale CSS page margins and element padding differently
+    // when the selected paper is Letter. Preserve the original mobile page box.
+    const mobilePrint = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent)
+      || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+    if (mobilePrint) document.getElementById("mobilePrintPage").media = "all";
+
     function autofitPrint() {
       document.documentElement.style.fontSize = "10.75pt";
       const cv = document.getElementById("cv");
       if (!cv?.classList) return;
       cv.classList.remove("print-compact");
-      // Chrome fires beforeprint before matchMedia('print') changes. Apply print
-      // rules temporarily to measure the padded CV at the full A4 page size.
-      const pageHeight = 297 * 96 / 25.4;
+      // Chrome fires beforeprint before matchMedia('print') changes. Measure
+      // the content area with the same half-inch inset on both print paths.
+      const contentHeight = (297 - 2 * 12.7) * 96 / 25.4;
       const rootStyle = document.documentElement.style;
       const originalWidth = rootStyle.getPropertyValue?.("width") || "";
       const originalPriority = rootStyle.getPropertyPriority?.("width") || "";
@@ -1209,7 +1218,7 @@
       try {
         printRules.forEach(rule => { rule.media.mediaText = "all"; });
         screenRules.forEach(({rule}) => { rule.media.mediaText = "not all"; });
-        rootStyle.setProperty?.("width", "210mm", "important");
+        rootStyle.setProperty?.("width", `${210 - 2 * 12.7}mm`, "important");
         // Screen device-pixel rounding changes thin borders. Measure without
         // them, then add the exact 1px print rule for each section heading.
         cv.classList.add("print-measuring");
@@ -1217,7 +1226,7 @@
         const measureHeight = () => cv.getBoundingClientRect().height + headingBorders;
         // Choose the largest readable size that fits, instead of stretching
         // section gaps. Keep a small rounding allowance at the page bottom.
-        const availableHeight = pageHeight - 2;
+        const availableHeight = contentHeight - 2;
         if (measureHeight() > availableHeight) cv.classList.add("print-compact");
         for (let hundredths = 1175; hundredths >= 1075; hundredths -= 5) {
           rootStyle.fontSize = `${hundredths / 100}pt`;

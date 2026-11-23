@@ -3,6 +3,25 @@ import {readFileSync} from 'node:fs';
 import test from 'node:test';
 import vm from 'node:vm';
 
+test('native mobile print margins apply to phones and iPads, including desktop-mode iPads', () => {
+  const html = readFileSync(new URL('../index.html', import.meta.url), 'utf8');
+  const source = html.slice(html.indexOf('    const mobilePrint ='), html.indexOf('    function autofitPrint()'));
+  for (const [userAgent, platform, maxTouchPoints, expected] of [
+    ['Mozilla/5.0 (Linux; Android 14)', 'Linux armv8l', 5, 'all'],
+    ['Mozilla/5.0 (iPhone)', 'iPhone', 5, 'all'],
+    ['Mozilla/5.0 (Macintosh)', 'MacIntel', 5, 'all'],
+    ['Mozilla/5.0 (Macintosh)', 'MacIntel', 0, 'not all'],
+    ['Mozilla/5.0 (Windows NT 10.0)', 'Win32', 10, 'not all'],
+  ]) {
+    const sheet = {media: 'not all'};
+    vm.runInNewContext(source, {
+      navigator: {userAgent, platform, maxTouchPoints},
+      document: {getElementById: () => sheet},
+    });
+    assert.equal(sheet.media, expected);
+  }
+});
+
 test('print waits for both bundled font weights before opening the dialog', async () => {
   const html = readFileSync(new URL('../index.html', import.meta.url), 'utf8');
   const source = html.slice(html.indexOf('    function autofitPrint()'), html.indexOf('    let profileImageVisible'));
@@ -55,10 +74,9 @@ test('print fitting uses readable sizes, a compact fallback, and restores screen
         assert.equal(media.mediaText, 'all');
         assert.equal(screenMedia.mediaText, 'not all');
         assert.equal(classes.has('print-measuring'), true);
-        assert.equal(style.width, '210mm');
+        assert.equal(style.width, '184.6mm');
         const compact = classes.has('print-compact') ? .9 : 1;
-        const verticalPadding = 96; // Two half-inch insets at 96 CSS pixels per inch.
-        return {height: verticalPadding + height * parseFloat(style.fontSize) / 10.75 * compact};
+        return {height: height * parseFloat(style.fontSize) / 10.75 * compact};
       },
     })},
     window: {addEventListener() {}},
