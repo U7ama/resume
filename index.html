@@ -927,7 +927,7 @@
       }
     }
   </style>
-  <link rel="stylesheet" href="studio.css?v=full-page-print-1">
+  <link rel="stylesheet" href="studio.css?v=borderless-print-2">
 </head>
 
 <body data-cv-type="software">
@@ -1190,9 +1190,9 @@
       const cv = document.getElementById("cv");
       if (!cv?.classList) return;
       cv.classList.remove("print-compact");
-      // Chrome fires beforeprint before matchMedia('print') changes. Temporarily
-      // apply the actual print rules at the A4 content width to measure reliably.
-      const printableHeight = (297 - 2 * 12.7) * 96 / 25.4;
+      // Chrome fires beforeprint before matchMedia('print') changes. Apply print
+      // rules temporarily to measure the padded CV at the full A4 page size.
+      const pageHeight = 297 * 96 / 25.4;
       const rootStyle = document.documentElement.style;
       const originalWidth = rootStyle.getPropertyValue?.("width") || "";
       const originalPriority = rootStyle.getPropertyPriority?.("width") || "";
@@ -1209,7 +1209,7 @@
       try {
         printRules.forEach(rule => { rule.media.mediaText = "all"; });
         screenRules.forEach(({rule}) => { rule.media.mediaText = "not all"; });
-        rootStyle.setProperty?.("width", `${210 - 2 * 12.7}mm`, "important");
+        rootStyle.setProperty?.("width", "210mm", "important");
         // Screen device-pixel rounding changes thin borders. Measure without
         // them, then add the exact 1px print rule for each section heading.
         cv.classList.add("print-measuring");
@@ -1217,7 +1217,7 @@
         const measureHeight = () => cv.getBoundingClientRect().height + headingBorders;
         // Choose the largest readable size that fits, instead of stretching
         // section gaps. Keep a small rounding allowance at the page bottom.
-        const availableHeight = printableHeight - 2;
+        const availableHeight = pageHeight - 2;
         if (measureHeight() > availableHeight) cv.classList.add("print-compact");
         for (let hundredths = 1175; hundredths >= 1075; hundredths -= 5) {
           rootStyle.fontSize = `${hundredths / 100}pt`;

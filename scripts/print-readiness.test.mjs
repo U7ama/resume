@@ -55,9 +55,10 @@ test('print fitting uses readable sizes, a compact fallback, and restores screen
         assert.equal(media.mediaText, 'all');
         assert.equal(screenMedia.mediaText, 'not all');
         assert.equal(classes.has('print-measuring'), true);
-        assert.equal(style.width, '184.6mm');
+        assert.equal(style.width, '210mm');
         const compact = classes.has('print-compact') ? .9 : 1;
-        return {height: height * parseFloat(style.fontSize) / 10.75 * compact};
+        const verticalPadding = 96; // Two half-inch insets at 96 CSS pixels per inch.
+        return {height: verticalPadding + height * parseFloat(style.fontSize) / 10.75 * compact};
       },
     })},
     window: {addEventListener() {}},

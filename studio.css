@@ -180,7 +180,8 @@ DEALINGS IN THE FONT SOFTWARE.
   #studio, .print-toolbar, .editor-pane { display: none !important; }
   html, body { width: auto !important; height: auto !important; }
   .app-layout { width: auto !important; }
-  #cv { width: 100% !important; height: auto !important; min-height: 0; padding: 0 !important; display: block !important; }
+  /* Keep the half-inch inset inside the CV on every printed page. */
+  #cv { width: 100% !important; height: auto !important; min-height: 0; display: block !important; box-decoration-break: clone; }
   #cv > * { flex-shrink: 0; }
   #cv ul { padding-left: 1.2rem; }
   .resume-section { margin-top: .65rem; break-inside: auto; }
@@ -191,5 +192,4 @@ DEALINGS IN THE FONT SOFTWARE.
   #cv.print-compact #contact { margin-top: .5rem !important; margin-bottom: .3rem !important; row-gap: .2rem; }
   .entry { break-inside: avoid; }
   h1, h2, .entry-heading { break-after: avoid; }
-  @page { size: A4; margin: 12.7mm; }
 }
