@@ -13,7 +13,7 @@ Full-stack engineer with 4+ years building production SaaS applications, APIs, a
 ## Contact
 
 - email | mailto:u7amaaslam@gmail.com | u7amaaslam@gmail.com
-- website | https://portfolio.usamaaslam.site/ | usamaaslam.site
+- website | https://portfolio.usamaaslam.site/ | portfolio.usamaaslam.site
 - linkedin | https://www.linkedin.com/in/usama-aslam-638584194/ | linkedin.com/in/usama-aslam-638584194
 - github | https://github.com/U7ama | github.com/U7ama
 - phone | tel:+923016441046 | +92 301 6441046 · Gujranwala, Pakistan

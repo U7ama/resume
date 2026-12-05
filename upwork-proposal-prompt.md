@@ -254,7 +254,7 @@ Paste the questions exactly as shown, or write NONE.
 <OPTIONAL_CONTEXT>
 Client name explicitly shown: UNKNOWN
 Usama's intended hourly rate or fixed-price bid: UNKNOWN
-Current public Upwork profile rate: CONFIRM CURRENT VALUE BEFORE INCLUDING; NOT AN AUTOMATIC BID
+Current public Upwork profile rate: $3.00/hr (NOT AN AUTOMATIC BID — confirm bid per job)
 Usama's minimum acceptable rate or scope boundary: UNKNOWN
 Fixed-price scope Usama is willing to include: UNKNOWN
 Weekly availability: CONFIRM CURRENT VALUE BEFORE INCLUDING

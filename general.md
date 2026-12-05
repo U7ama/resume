@@ -12,7 +12,7 @@ Technology professional with 4+ years of experience delivering digital products 
 ## Contact
 
 - email | mailto:u7amaaslam@gmail.com | u7amaaslam@gmail.com
-- website | https://usamaaslam.site/ | usamaaslam.site
+- website | https://portfolio.usamaaslam.site/ | portfolio.usamaaslam.site
 - linkedin | https://www.linkedin.com/in/usama-aslam-638584194/ | linkedin.com/in/usama-aslam-638584194
 - github | https://github.com/U7ama | github.com/U7ama
 - phone | tel:+923016441046 | +92 301 6441046 · Gujranwala, Pakistan
@@ -53,7 +53,7 @@ Technology professional with 4+ years of experience delivering digital products 
 - Development | React, Next.js, TypeScript, Node.js, Python, REST APIs.
 - Data & Delivery | PostgreSQL, MongoDB, cloud deployment, Docker, Terraform, CI/CD.
 - Applied AI | AI assistants, retrieval-augmented generation, image analysis, human-reviewed automation.
-- Communication | Client discussions, written progress updates, requirements clarification, customer feedback, remote teamwork.
+- Communication | Client discussions, progress updates, requirements clarity, customer feedback, teamwork.
 
 ## Education
 

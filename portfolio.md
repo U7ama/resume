@@ -20,7 +20,7 @@
 ## Contact
 
 - email | Email | mailto:u7amaaslam@gmail.com
-- website | Main Portfolio | https://usamaaslam.site/
+- website | Portfolio | https://portfolio.usamaaslam.site/
 - github | GitHub | https://github.com/U7ama
 - linkedin | LinkedIn | https://www.linkedin.com/in/usama-aslam-638584194/
 - instagram | Instagram | https://www.instagram.com/u7ama.aslam/
