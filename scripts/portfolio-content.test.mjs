@@ -18,7 +18,7 @@ test('parses the published portfolio contract', () => {
       .filter((project) => project.featuredOrder !== null)
       .sort((a, b) => a.featuredOrder - b.featuredOrder)
       .map((project) => project.id),
-    ['alignav-monitoring', 'blindspot-edu', 'copilot-travel'],
+    ['alignav-monitoring', 'blindspot-edu', 'deviceops-ai-copilot'],
   );
 });
 

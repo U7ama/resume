@@ -2,7 +2,7 @@
 
 > Full-Stack Engineer | Applied AI & Cloud
 
-Full-stack engineer with 4+ years building production SaaS applications, APIs, and real-time AV/IoT systems. Experience spans React, Next.js, Node.js, Python, and cloud deployment, with applied AI work in tenant-scoped assistants, RAG, and multimodal integrations.
+Full-stack engineer with 4+ years shipping SaaS products, APIs, and real-time AV/IoT systems. Combines end-to-end architecture with applied AI grounded in citations, human approvals, and evaluations.
 
 ## Display Options
 
@@ -23,33 +23,31 @@ Full-stack engineer with 4+ years building production SaaS applications, APIs, a
 
 ### Full Stack Engineer | Freelance via Upwork (Remote, Gujranwala) | Jul 2024 - Present
 
-- Provide freelance full-stack development services to clients through Upwork.
+- Deliver full-stack web products, backend API integrations, and production troubleshooting for international clients across 18 Upwork engagements using React, Next.js, Node.js, and Python.
 
 ### Full Stack Engineer | AlignAV (Remote, Gujranwala) | Aug 2024 - Sep 2026
 
-- Built [AlignAV](https://www.alignav.com/) asset-management dashboards and real-time AV/IoT monitoring services for 5,000+ connected devices, including Azure IoT edge services and a C# Windows monitoring client.
-- Implemented a tenant-scoped, read-only AI assistant providing cited troubleshooting guidance from authorized room/device data and knowledge articles.
-- Added AI-assisted import mapping and validation warnings, with human review before records are saved.
-- Managed deployment pipelines using Azure DevOps and Docker.
+- Built [AlignAV](https://www.alignav.com/) dashboards, Azure IoT edge services, and a C# Windows client tracking 5,000+ devices, cutting redundant traffic via state-change reporting with lightweight heartbeats (Next.js, Node.js, Python).
+- Built a tenant-isolated AI troubleshooting assistant with source citations, plus AI-assisted import mapping gated by human validation before saving.
+- Managed automated container builds and deployment pipelines using Docker and Azure DevOps.
 
 ### Node.js Developer | Olumi Tech (Remote, Gujranwala) | Nov 2023 - Jan 2025
 
-- Delivered full-stack features, APIs, and integrations across seven healthcare, travel, e-commerce, and productivity products using React, Node.js, and FastAPI, with cloud deployment support.
-- Integrated Gemini image analysis for ingredient identification and recipe discovery in [Cool Potato](https://apps.apple.com/ca/app/coolpotato/id6677017071), and OpenAI-assisted journaling in Diary Synergy.
+- Shipped full-stack features, REST APIs, and cloud deployments across seven healthcare, travel, real estate, and e-commerce products (React, Node.js, FastAPI).
+- Delivered vision-based dietary recipe discovery in [Cool Potato](https://apps.apple.com/ca/app/coolpotato/id6677017071), AI journaling in Diary Synergy, and clinic/lab workflow modules (Sunridge Medical, MedLab QCS).
 
 ### Full Stack Developer | Xecutors (Islamabad) | Aug 2022 - Oct 2023
 
-- Developed Node.js serverless microservices behind Kong API Gateway at [Xecutors](https://www.xecutors.com/), using OpenAPI 3 and OAuth.
-- Automated AWS/GCP infrastructure with Terraform and deployed Kong Ingress on GKE/Anthos.
-- Built independently deployable Next.js/TypeScript microfrontends and integrated PostgreSQL/GraphQL services with payments, messaging, travel, document signing, and PDF generation.
+- Developed Node.js serverless microservices with API gateway routing and OAuth access control at [Xecutors](https://www.xecutors.com/), automating AWS and GCP infrastructure with Terraform and Kubernetes.
+- Built independently deployable Next.js/TypeScript microfrontends, reusable travel booking components ([Copilot Travel](https://copilottravel.com/)), and PostgreSQL/GraphQL integrations for payments, messaging, flight search, e-signatures, and PDF ticketing.
 
 ### React/Node.js Developer | Stash Technologies (Remote, Islamabad) | Mar 2022 - Aug 2022
 
-- Built hotel discovery and booking flows for [Roomph.pk](https://roomph.pk/) using React, Node.js, and MongoDB; reduced redundant rendering and API requests.
+- Engineered hotel search, property comparison, and booking flows for [Roomph.pk](https://roomph.pk/) using React, Node.js, and MongoDB; reduced redundant rendering and API requests.
 
 ## Technical Skills
 
-- AI & Automation | RAG (pgvector, hybrid search, RRF), LLM integrations (OpenAI, Gemini), n8n, AI agents, MCP, multimodal vision, structured outputs (Zod), streaming APIs (SSE), evaluations, observability.
+- AI & Automation | RAG (pgvector, hybrid search, RRF), LLM integrations (OpenAI, Gemini), Strands, AI agents, MCP, n8n, multimodal vision, structured outputs (Zod), streaming APIs (SSE), evaluations, observability.
 - Frontend & UI | React, Next.js, TypeScript, Tailwind CSS, Three.js, WebGL, Playwright (E2E).
 - Backend & APIs | Node.js, Python, FastAPI, C#, REST, GraphQL, WebSockets, Redis queues.
 - Cloud, Data & Integrations | PostgreSQL, MongoDB, MySQL, Cosmos DB, Firebase, AWS, GCP, Azure IoT, Docker, Kubernetes, Terraform, CI/CD (GitHub Actions, Azure DevOps), Stripe, Shopify.
@@ -60,8 +58,8 @@ Full-stack engineer with 4+ years building production SaaS applications, APIs, a
 
 ## Selected Projects
 
-- [AlignAV](https://www.alignav.com/) - Built real-time AV/IoT monitoring dashboards and edge services for 5,000+ connected devices with Azure IoT, Cosmos DB, and a tenant-scoped AI troubleshooting assistant.
-- [Blindspot Edu](https://blindspot-edu.online) - Built a Next.js/FastAPI lecture-learning platform with Whisper transcription, Qwen prerequisite checks, diagnostic quizzes, and timestamped evidence; deployed on AWS with S3, Polly, and SES.
-- [Copilot Travel](https://copilottravel.com/) - Built a reusable Next.js/TypeScript web component for flight search and booking through Xecutors.
-- [DeviceOps AI Copilot](https://github.com/U7ama/deviceops-ai-copilot) - Built a multi-tenant AI copilot with pgvector RAG, approval-gated workflows, signed n8n automation, and an Expo companion app; added a 40-case evaluation suite.
-- [Interactive portfolio](https://portfolio.usamaaslam.site/) - Built [main](https://usamaaslam.site/), [Three.js](https://3d.usamaaslam.site/), and [desktop-style](https://os.usamaaslam.site/) portfolio experiences.
+- [AlignAV](https://portfolio.usamaaslam.site/projects/alignav) - Real-time AV/IoT telemetry for 5,000+ devices with state-change edge reporting and cited AI troubleshooting (Next.js, Python, Azure IoT).
+- [Blindspot Edu](https://portfolio.usamaaslam.site/projects/blindspot-edu) - Lecture-learning platform diagnosing missing prerequisites with worked examples and timestamped transcript proof (Next.js, FastAPI, AWS).
+- [DeviceOps AI Copilot](https://portfolio.usamaaslam.site/projects/deviceops) - Evidence-backed equipment incident platform with specialist/critic review, approval gates, recovery verification, and 40-case evals (Next.js, PostgreSQL).
+- [Copilot Travel](https://portfolio.usamaaslam.site/projects/copilot) - Reusable flight-search and booking component built for partner travel sites (Next.js, TypeScript).
+- [Interactive portfolio](https://portfolio.usamaaslam.site/) - Architecture case studies ([web](https://usamaaslam.site/)), synced [3D desk](https://3d.usamaaslam.site/), and [desktop OS](https://os.usamaaslam.site/) apps.

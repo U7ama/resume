@@ -2,7 +2,7 @@
 
 > Technology Professional | Digital Products & Delivery
 
-Technology professional with 4+ years of experience delivering digital products across healthcare, travel, e-commerce, and AV/IoT. Combines hands-on software development with experience integrating business workflows, cloud services, and practical AI features. Communicates with clients throughout the delivery process, clarifies requests, shares progress, and uses customer feedback to implement practical improvements.
+Technology professional with 4+ years building digital products across healthcare, travel, e-commerce, and AV/IoT. Combines software engineering, cloud delivery, and practical AI features with clear client communication and feedback-driven improvements.
 
 ## Display Options
 
@@ -22,7 +22,7 @@ Technology professional with 4+ years of experience delivering digital products 
 
 ### Full Stack Engineer | Freelance via Upwork (Remote, Gujranwala) | Jul 2024 - Present
 
-- Provide freelance full-stack development services to clients through Upwork.
+- Scoped client requirements, shared clear updates, and delivered web applications across 18 Upwork contracts (React, Next.js, Node.js, Python).
 
 ### Full Stack Engineer | AlignAV (Remote, Gujranwala) | Aug 2024 - Sep 2026
 
@@ -63,7 +63,7 @@ Relevant coursework: Communication & Presentation Skills; Technical and Business
 
 ## Selected Projects
 
-- [AlignAV](https://www.alignav.com/) - Real-time monitoring platform for 5,000+ connected AV/IoT devices with room telemetry and AI troubleshooting.
-- [Blindspot Edu](https://blindspot-edu.online) - Lecture-learning platform with knowledge checks, focused explanations, and recording links.
-- [Copilot Travel](https://copilottravel.com/) - Reusable flight-search and booking component delivered through Xecutors.
-- [DeviceOps AI Copilot](https://github.com/U7ama/deviceops-ai-copilot) - AI assistant with retrieval, approval workflows, automation, and a mobile companion.
+- [AlignAV](https://portfolio.usamaaslam.site/projects/alignav) - Real-time AV/IoT monitoring for 5,000+ devices with state-change telemetry and cited AI troubleshooting.
+- [Blindspot Edu](https://portfolio.usamaaslam.site/projects/blindspot-edu) - Lecture-learning platform connecting prerequisite checks and worked examples to recording timestamps.
+- [Copilot Travel](https://portfolio.usamaaslam.site/projects/copilot) - Reusable flight-search and booking component built for partner travel websites (Next.js, TypeScript).
+- [DeviceOps AI Copilot](https://portfolio.usamaaslam.site/projects/deviceops) - Equipment incident assistant with cited evidence, human approval gates, and verified recovery checks.

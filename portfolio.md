@@ -34,15 +34,15 @@
 ### freelance-upwork | Full Stack Engineer | Freelance via Upwork | Remote (Gujranwala) | Jul 2024 - Present
 
 - website | https://www.upwork.com/freelancers/~0132997a5f96d10b1f
-- summary | Provide freelance full-stack development services to clients through Upwork.
-- detail | Work independently through Upwork on full-stack development.
+- summary | Deliver full-stack web products, backend API integrations, and production troubleshooting for clients across 18 fixed-price and hourly Upwork contracts.
+- detail | Manage requirements scoping, implementation, cloud deployment, and clean handoff documentation independently through Upwork.
 
 ### alignav | Full Stack Engineer | AlignAV | Remote (Gujranwala) | Aug 2024 - Sep 2026
 
 - website | https://www.alignav.com/
-- summary | Developed dashboards, edge services, and AI tools for an AV/IoT monitoring platform covering 5,000+ connected devices.
+- summary | Developed asset-management dashboards, Azure IoT edge services, a Windows monitoring client, and cited AI troubleshooting tools for an AV/IoT platform covering 5,000+ connected devices.
 - detail | Led development of Next.js asset-management and monitoring dashboards for 5,000+ connected devices, with telemetry from edge services and cloud infrastructure.
-- detail | Developed edge services and a C# Windows monitoring client connected to Azure IoT Hub.
+- detail | Developed Azure IoT Hub edge services and a C# Windows monitoring client, and updated device reporting to transmit full state readings on value changes with lightweight periodic heartbeats between updates.
 - detail | Implemented a tenant-scoped, read-only AI assistant providing cited troubleshooting guidance from authorized room/device data and knowledge articles.
 - detail | Added AI-assisted import mapping and validation warnings, with human review before records are saved.
 - detail | Managed deployment pipelines using Azure DevOps and Docker.
@@ -177,13 +177,14 @@
 
 ### deviceops-ai-copilot | DeviceOps AI Copilot | Applied AI / SaaS / IoT
 
-- summary | An AI copilot for device-operations teams, with multi-tenant RAG, cited troubleshooting guidance, approval-gated workflows, signed n8n automation, and an Expo technician app.
-- detail | Built a TypeScript workspace with Next.js, PostgreSQL Row-Level Security, pgvector semantic retrieval, PostgreSQL full-text search, and reciprocal-rank fusion for cited troubleshooting guidance.
-- detail | Implemented Zod-validated diagnoses and bounded, tenant-scoped read-only tool workflows, with prompt-injection defenses, approval-gated incident proposals, idempotency, audit events, and durable, reconnectable SSE run timelines.
-- detail | Added pg-boss workers and a transactional outbox, signed n8n incident routing with replay protection, and a read-only MCP adapter over authorized application services.
-- detail | Created an Expo technician app with secure sign-in, room and device context, reconnectable run status, citations, uncertainty indicators, and approval status.
-- detail | Added a 40-case evaluation suite plus unit, API-smoke, contract, MCP, and load checks for retrieval quality, output validity, isolation, retries, and failure handling.
-- technologies | Next.js, TypeScript, PostgreSQL, pgvector, Drizzle ORM, pg-boss, Zod, n8n, Expo, Playwright, Docker, MCP, SSE
+- featured | 3
+- summary | Evidence-backed equipment incident investigation and recovery platform combining bounded AI specialists, mobile field evidence capture, human approvals, and verified recovery checks.
+- detail | Built a multi-tenant TypeScript workspace using Next.js, PostgreSQL Row-Level Security, pgvector semantic retrieval, full-text search, and reciprocal-rank fusion so investigations rely strictly on authorized tenant evidence and citations.
+- detail | Engineered bounded Network, System, and Power specialist investigations followed by a Critic review via Python Strands and invocation-scoped MCP tools, alongside restricted container analysis for CSV telemetry charts and acoustic spectra.
+- detail | Enforced permission boundaries in the backend: model recommendations cannot bypass roles, self-approve, or close an incident without exact proposal hashes, CSRF/idempotent approval gates, and three fresh healthy recovery observations across affected devices.
+- detail | Added an Expo mobile companion app for room/device field photo capture, checksum verification, and quarantine scanning, plus signed webhook and replay-protected n8n incident notifications.
+- detail | Verified reliability with a 40-case evaluation suite plus unit, API-smoke, contract, MCP, and load checks covering retrieval quality, output schema validity, tenant isolation, retries, and failure handling.
+- technologies | Next.js, TypeScript, Python, Strands, PostgreSQL, pgvector, Drizzle ORM, pg-boss, Zod, n8n, Expo, Playwright, Docker, MCP, SSE, AWS AgentCore
 - link | Core Repository | https://github.com/U7ama/deviceops-ai-copilot
 - link | Mobile App | https://github.com/U7ama/deviceops-mobile
 - link | Automations | https://github.com/U7ama/deviceops-automations
@@ -191,9 +192,9 @@
 ### alignav-monitoring | AlignAV Monitoring | AI / SaaS / IoT
 
 - featured | 1
-- summary | Asset management and real-time monitoring for 5,000+ connected AV/IoT devices, with live room telemetry and AI troubleshooting guidance.
+- summary | Asset management and real-time monitoring for 5,000+ connected AV/IoT devices, with state-change telemetry optimization and citation-grounded AI troubleshooting.
 - detail | Built a multi-tenant Next.js dashboard with Cosmos DB and WebSockets for live device status and room telemetry.
-- detail | Developed edge services and a C# Windows monitoring client communicating with Azure IoT Hub.
+- detail | Developed Azure IoT Hub edge services and a C# Windows monitoring client, updating reporting to send full state payloads only when values change while maintaining lightweight periodic heartbeats.
 - detail | Implemented a tenant-scoped, read-only AI assistant providing cited troubleshooting guidance from authorized room/device data and knowledge articles.
 - detail | Added AI-assisted import mapping and validation warnings, with human review before records are saved.
 - technologies | Next.js, TypeScript, Node.js, Python, C#, Azure IoT, Cosmos DB, Docker, WebSockets
@@ -201,7 +202,6 @@
 
 ### copilot-travel | Copilot Travel | Travel / Web Component
 
-- featured | 3
 - summary | A reusable flight-search and booking web component delivered through Xecutors for integration into existing websites.
 - detail | Built a Next.js/TypeScript frontend and packaged it as a reusable web component with Stencil.js and Bit.
 - detail | Used Apollo GraphQL subgraphs and serverless functions deployed across GCP, AWS, and Azure, with load balancing for performance and availability.
@@ -283,9 +283,8 @@
 
 ### info-latch | InfoLatch | Agency / Website
 
-- summary | A responsive website presenting a software-development agency, its services, process, and client work.
+- summary | Built a responsive web application presenting a software-development agency's services, process, and portfolio.
 - technologies | Next.js, Tailwind CSS
-- link | Website | https://infolatch.uk/
 
 ### anchored-to-you | Anchored To You | AI / Computer Vision
 

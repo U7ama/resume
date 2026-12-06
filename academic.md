@@ -22,46 +22,46 @@ Computer Science graduate with 4+ years delivering SaaS products, APIs, and moni
 
 ### Bachelor of Science in Computer Science | PMAS Arid Agriculture University, Rawalpindi | 2018 - 2022
 
-CGPA: 3.30/4.00; aggregate: 70.42%. Result notified 1 December 2022. English-medium instruction and assessment certified by PMAS-AAUR on 30 October 2026. Academic reference letters available on request.
+CGPA: 3.30/4.00 (70.42%), notified 1 Dec 2022; English-medium certified 30 Oct 2026. References: Muhammad Azhar (Nov 2026) & Dr. Saif ur Rehman (Feb 2023).
 
 ## Academic Preparation
 
 - Management preparation (grade A): Introduction to Management; Statistics and Probability; Financial Accounting; Technical and Business Writing; Communication & Presentation Skills.
 - Artificial Intelligence, Computer Networks, Parallel and Distributed Computing, Mobile Application Development, and Information Security.
-- Final Year Project I and II completed; Final Year Project II grade: A.
+- Final Year Project I–II (FYP-II grade A) — plant image-recognition web app built for university research.
 
 ## Experience
 
 ### Full Stack Engineer | Freelance via Upwork (Remote, Gujranwala) | Jul 2024 - Present
 
-- Provide freelance full-stack development services to clients through Upwork.
+- Deliver web products and API integrations across 18 Upwork engagements (React, Next.js, Node.js, Python).
 
 ### Full Stack Engineer | AlignAV (Remote, Gujranwala) | Aug 2024 - Sep 2026
 
-- Built AV/IoT dashboards and monitoring for 5,000+ devices, including Azure IoT edge services and a C# Windows client.
-- Implemented a tenant-scoped AI assistant with citations, plus AI-assisted import mapping with validation and human review.
-- Managed deployment pipelines using Azure DevOps and Docker.
+- Built AV/IoT dashboards, Azure IoT edge services, and a C# Windows client monitoring 5,000+ devices, cutting traffic via state-change reporting with heartbeats (Next.js, Node.js, Python).
+- Built a tenant-isolated AI assistant with citations and human-reviewed import mapping before saving.
+- Managed automated builds and deployment pipelines using Docker and Azure DevOps.
 
 ### Node.js Developer | Olumi Tech (Remote, Gujranwala) | Nov 2023 - Jan 2025
 
-- Delivered features, APIs, and integrations across seven healthcare, travel, e-commerce, and productivity products.
-- Integrated image analysis for ingredient identification and recipe discovery, and AI-assisted journaling.
+- Shipped full-stack features, APIs, and clinic/lab systems (Sunridge Medical, MedLab QCS) across seven products (React, Node.js, FastAPI).
+- Integrated vision-based dietary recipe discovery in Cool Potato and AI-assisted journaling in Diary Synergy.
 
 ### Full Stack Developer | Xecutors (Islamabad) | Aug 2022 - Oct 2023
 
-- Developed serverless services, independently deployable web interfaces, and integrations for payments, messaging, travel, and document workflows.
-- Automated cloud infrastructure with Terraform and deployed Kong Ingress on GKE/Anthos.
+- Built serverless APIs, Next.js/TypeScript microfrontends, and payment, travel, messaging, and signing workflows.
+- Automated AWS and GCP cloud infrastructure with Terraform and Kubernetes.
 
 ### React/Node.js Developer | Stash Technologies (Remote, Islamabad) | Mar 2022 - Aug 2022
 
-- Built hotel discovery and booking flows for Roomph.pk using React, Node.js, and MongoDB; reduced redundant rendering and API requests.
+- Engineered hotel discovery and booking flows for Roomph.pk using React, Node.js, and MongoDB; reduced redundant rendering and API requests.
 
 ## Selected Projects
 
-- [AlignAV](https://www.alignav.com/) - Real-time AV/IoT monitoring platform and asset management for 5,000+ devices with Azure IoT, Cosmos DB, and AI assistant.
-- [Blindspot Edu](https://blindspot-edu.online) - Lecture-learning platform with prerequisite diagnostics, worked examples, and timestamped evidence; Next.js, FastAPI, Whisper, Qwen, AWS.
-- [Copilot Travel](https://copilottravel.com/) - Flight-search and booking component delivered through Xecutors.
-- [DeviceOps AI Copilot](https://github.com/U7ama/deviceops-ai-copilot) - Multi-tenant AI copilot with pgvector retrieval, approval workflows, n8n automation, an Expo companion, and 40-case evaluation.
+- [AlignAV](https://portfolio.usamaaslam.site/projects/alignav) - Real-time AV/IoT monitoring for 5,000+ devices with state-change telemetry and cited AI troubleshooting.
+- [Blindspot Edu](https://portfolio.usamaaslam.site/projects/blindspot-edu) - Lecture platform diagnosing missing prerequisites with worked examples and timestamped evidence.
+- [DeviceOps AI Copilot](https://portfolio.usamaaslam.site/projects/deviceops) - Incident AI pairing specialist/critic review, approval gates, recovery checks, and 40-case evals.
+- [Copilot Travel](https://portfolio.usamaaslam.site/projects/copilot) - Reusable flight-search and booking component delivered through Xecutors (Next.js, TypeScript).
 
 ## Technical Skills
 

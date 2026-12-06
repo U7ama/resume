@@ -149,7 +149,7 @@
         ],
         "Code": {
           "S3Bucket": "resume-studio-129631621612-us-east-1",
-          "S3Key": "deploy/api-4a064a281646dcd773bd.zip"
+          "S3Key": "deploy/api-314bf6fe47ea479f90c4.zip"
         },
         "Environment": {
           "Variables": {
@@ -208,8 +208,8 @@
         "FunctionName": {
           "Ref": "Api"
         },
-        "CodeSha256": "SgZKKBZG3NdzvcrxuLiA4w3cYFBl2daIitLUTS76gEs=",
-        "Description": "deploy/api-4a064a281646dcd773bd.zip"
+        "CodeSha256": "MUv2/kfqR5+QxOJYXQuGrKErgc1HtujPPptX52jEiRk=",
+        "Description": "deploy/api-314bf6fe47ea479f90c4.zip"
       },
       "Metadata": {
         "com.aws.cloudformation.Context": {
