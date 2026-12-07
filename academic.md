@@ -15,7 +15,7 @@ Computer Science graduate with 4+ years delivering SaaS products, APIs, and moni
 - website | https://portfolio.usamaaslam.site/ | portfolio.usamaaslam.site
 - linkedin | https://www.linkedin.com/in/usama-aslam-638584194/ | linkedin.com/in/usama-aslam-638584194
 - github | https://github.com/U7ama | github.com/U7ama
-- phone | tel:+923016441046 | +92 301 6441046 · Gujranwala, Pakistan
+- phone | tel:+923016441046 | +92 301 6441046 · Lahore, Pakistan
 - upwork | https://www.upwork.com/freelancers/~0132997a5f96d10b1f | Upwork profile
 
 ## Education
@@ -32,7 +32,7 @@ CGPA: 3.30/4.00 (70.42%), notified 1 Dec 2022; English-medium certified 30 Oct 2
 
 ## Experience
 
-### Full Stack Engineer | Freelance via Upwork (Remote, Gujranwala) | Jul 2024 - Present
+### Full Stack Engineer | Freelance via Upwork (Remote, Lahore) | Jul 2024 - Present
 
 - Deliver web products and API integrations across 18 Upwork engagements (React, Next.js, Node.js, Python).
 

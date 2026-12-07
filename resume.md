@@ -25,13 +25,13 @@ Full-stack engineer with 4+ years shipping SaaS products, APIs, and real-time AV
 
 - Deliver full-stack web products, backend API integrations, and production troubleshooting for international clients across 18 Upwork engagements using React, Next.js, Node.js, and Python.
 
-### Full Stack Engineer | AlignAV (Remote, Lahore) | Aug 2024 - Sep 2026
+### Full Stack Engineer | AlignAV (Remote, Gujranwala) | Aug 2024 - Sep 2026
 
 - Built [AlignAV](https://www.alignav.com/) dashboards, Azure IoT edge services, and a C# Windows client tracking 5,000+ devices, cutting redundant traffic via state-change reporting with lightweight heartbeats (Next.js, Node.js, Python).
 - Built a tenant-isolated AI troubleshooting assistant with source citations, plus AI-assisted import mapping gated by human validation before saving.
 - Managed automated container builds and deployment pipelines using Docker and Azure DevOps.
 
-### Node.js Developer | Olumi Tech (Remote, Lahore) | Nov 2023 - Jan 2025
+### Node.js Developer | Olumi Tech (Remote, Gujranwala) | Nov 2023 - Jan 2025
 
 - Shipped full-stack features, REST APIs, and cloud deployments across seven healthcare, travel, real estate, and e-commerce products (React, Node.js, FastAPI).
 - Delivered vision-based dietary recipe discovery in [Cool Potato](https://apps.apple.com/ca/app/coolpotato/id6677017071), AI journaling in Diary Synergy, and clinic/lab workflow modules (Sunridge Medical, MedLab QCS).

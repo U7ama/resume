@@ -31,7 +31,7 @@
 
 ## Experience
 
-### freelance-upwork | Full Stack Engineer | Freelance via Upwork | Remote (Gujranwala) | Jul 2024 - Present
+### freelance-upwork | Full Stack Engineer | Freelance via Upwork | Remote (Lahore) | Jul 2024 - Present
 
 - website | https://www.upwork.com/freelancers/~0132997a5f96d10b1f
 - summary | Deliver full-stack web products, backend API integrations, and production troubleshooting for clients across 18 fixed-price and hourly Upwork contracts.

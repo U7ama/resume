@@ -24,14 +24,14 @@ Technology professional with 4+ years building digital products across healthcar
 
 - Scoped client requirements, shared clear updates, and delivered web applications across 18 Upwork contracts (React, Next.js, Node.js, Python).
 
-### Full Stack Engineer | AlignAV (Remote, Lahore) | Aug 2024 - Sep 2026
+### Full Stack Engineer | AlignAV (Remote, Gujranwala) | Aug 2024 - Sep 2026
 
 - Discussed client requirements and feedback, explained proposed changes, and provided progress updates while working with remote teams.
 - Delivered asset-management dashboards and monitoring services for 5,000+ connected devices, helping businesses track equipment and identify problems.
 - Added AI-assisted troubleshooting and import mapping with human review, highlighting possible mistakes before people saved information.
 - Managed deployment pipelines using Azure DevOps and Docker.
 
-### Node.js Developer | Olumi Tech (Remote, Lahore) | Nov 2023 - Jan 2025
+### Node.js Developer | Olumi Tech (Remote, Gujranwala) | Nov 2023 - Jan 2025
 
 - Delivered features and integrations across seven healthcare, travel, e-commerce, and productivity products, turning client requests into practical product improvements.
 - Integrated AI features for image analysis, ingredient identification, recipe discovery, and personal journaling.
