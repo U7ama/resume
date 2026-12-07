@@ -47,7 +47,7 @@ Full-stack engineer with 4+ years shipping SaaS products, APIs, and real-time AV
 
 ## Technical Skills
 
-- AI & Automation | RAG (pgvector, hybrid search, RRF), LLM integrations (OpenAI, Gemini), Strands, AI agents, MCP, n8n, multimodal vision, structured outputs (Zod), streaming APIs (SSE), evaluations, observability.
+- AI & Automation | RAG (pgvector, hybrid search, RRF), LLM integrations (OpenAI, Gemini), Strands, AI agents, MCP, Claude Code, n8n, multimodal vision, structured outputs (Zod), streaming APIs (SSE), evaluations, observability.
 - Frontend & UI | React, Next.js, TypeScript, Tailwind CSS, Three.js, WebGL, Playwright (E2E).
 - Backend & APIs | Node.js, Python, FastAPI, C#, REST, GraphQL, WebSockets, Redis queues.
 - Cloud, Data & Integrations | PostgreSQL, MongoDB, MySQL, Cosmos DB, Firebase, AWS, GCP, Azure IoT, Docker, Kubernetes, Terraform, CI/CD (GitHub Actions, Azure DevOps), Stripe, Shopify.

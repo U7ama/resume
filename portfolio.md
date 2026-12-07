@@ -340,7 +340,7 @@
 
 ### development | Development
 
-- item | Claude Code and OpenAI Codex for AI-assisted development, with engineering review and validation.
+- item | Claude Code, OpenAI Codex, Antigravity, and Ollama for AI-assisted development and local model workflows, with engineering review and validation.
 - item | Visual Studio Code with the Atom One Dark theme and Operator Mono for day-to-day development.
 - item | Brave as the primary browser for development and general use.
 - item | React for component-oriented frontend development.
